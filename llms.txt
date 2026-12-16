@@ -1,0 +1,38 @@
+# VIP Health Spa Dubai
+
+> Luxury Moroccan Bath and Royal Massage sanctuary in Dubai offering both In-Center suites and private Out-Call sessions (home, hotel, and residence visits). Reservations exclusively via WhatsApp: +971 58 308 2934.
+
+## Service Modes
+- In-Center Sanctuary (private candlelit luxury rooms & hammam suites)
+- Out-Call Private Service (therapists dispatched to residences, villas, and hotels across Dubai)
+
+## Dubai Areas Covered
+- Al Barsha 1
+- JVC (Jumeirah Village Circle)
+- Business Bay
+- Dubai Marina
+- Motor City
+
+## Moroccan Bath Services
+- Standard Moroccan Bath (45 min / 60 min)
+- Royal Moroccan Bath (60 min Moroccan bath with scrub of your choice: coffee scrub or original scrub + body mask with organic mud)
+
+## Massage Services
+- Normally Relax Massage
+- Therapeutic Massage
+- Hot Oil Massage Session
+- VIP Royal Massage
+
+## Languages
+- English (Primary)
+- Arabic (Secondary / RTL)
+
+## Reservations & Contact
+- WhatsApp Only: +971 58 308 2934 (https://wa.me/971583082934)
+- No public pricing listed; guests inquire directly on WhatsApp.
+
+## Pages
+- Home: index.html
+- About Us: about.html
+- Services: services.html
+- Team & Contact: contact.html
