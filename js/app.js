@@ -284,6 +284,15 @@
       cnt_s10_title: "We Look Forward to Welcoming You",
       cnt_s10_sub: "Take a breath, leave the city noise behind, and message VIP Health Spa Dubai on WhatsApp today.",
 
+      map_eyebrow: "Find Us",
+      map_title: "Visit Our Golden Key Sanctuary",
+      map_sub: "Find our In-Center suites in Dubai and get directions with a single tap.",
+      map_card_title: "VIP Health Spa Dubai",
+      map_card_addr: "Dubai, United Arab Emirates",
+      map_note: "In-Center visits by WhatsApp appointment",
+      map_btn_dir: "Get Directions",
+      map_btn_open: "Open in Google Maps",
+
       footer_desc: "Luxury Moroccan Bath & Royal Massage sanctuary in Dubai — In-Center suites and private Out-Call sessions.",
       footer_nav_t: "Explore Pages",
       footer_areas_t: "Dubai Locations",
@@ -572,6 +581,15 @@
       cfaq_2_a: "بكل تأكيد، اضغط على زر طلب الأخصائية أسفل صورتها لتنسيق موعدك مباشرة.",
       cnt_s10_title: "يسعدنا استقبالك في أي وقت",
       cnt_s10_sub: "امنح نفسك استراحة تستحقها من صخب اليوم وتواصل معنا الآن عبر واتساب.",
+
+      map_eyebrow: "موقعنا",
+      map_title: "زورونا في ملاذ المفتاح الذهبي",
+      map_sub: "اعثر على أجنحتنا داخل المركز في دبي بسهولة، واحصل على الاتجاهات بلمسة واحدة.",
+      map_card_title: "VIP Health Spa دبي",
+      map_card_addr: "دبي، الإمارات العربية المتحدة",
+      map_note: "الزيارة داخل المركز بموعد مسبق عبر واتساب",
+      map_btn_dir: "احصل على الاتجاهات",
+      map_btn_open: "افتح في خرائط جوجل",
 
       footer_desc: "مركز VIP Health Spa دبي للحمام المغربي والمساج الملكي — جلسات داخل المركز وخارج المركز بأعلى مستوى من الرفاهية.",
       footer_nav_t: "صفحات الموقع",
